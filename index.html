@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TableMate POS — Real-Time Hotel & Restaurant Management App</title>
+    <meta
+      name="description"
+      content="TableMate POS is a real-time, offline-ready Point of Sale and Kitchen Display System for hotels and restaurants. Manage tables, orders, staff and kitchen workflow from one simple app."
+    />
+    <meta
+      name="keywords"
+      content="hotel POS software, restaurant management app, kitchen display system, table management app, offline POS, restaurant order management, hotel staff management software"
+    />
+    <meta name="author" content="TableMate" />
+    <link rel="canonical" href="https://www.tablemate.com/" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%231B2A3A%22/><text x=%2250%22 y=%2266%22 font-size=%2244%22 font-family=%22monospace%22 font-weight=%22700%22 fill=%22%23C9A55C%22 text-anchor=%22middle%22>TF</text></svg>"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#1B2A3A" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="TableMate POS — Real-Time Hotel & Restaurant Management App"
+    />
+    <meta
+      property="og:description"
+      content="Run your hotel floor and kitchen from one screen. Real-time order sync, table management, and offline support — built for busy restaurants and hotels."
+    />
+    <meta property="og:url" content="https://www.tablemate.com/" />
+    <meta property="og:site_name" content="TableMate POS" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="TableMate POS — Real-Time Hotel & Restaurant Management App"
+    />
+    <meta
+      name="twitter:description"
+      content="Manage tables, kitchen orders, and staff in real time — even when the Wi-Fi drops."
+    />
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "TableMate POS",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, Android, iOS",
+        "description": "Real-time Point of Sale and Kitchen Display System for hotels and restaurants, with offline support, table management, and staff permission controls.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "TableMate",
+          "email": "hello@tablemate.com",
+          "telephone": "+91-9XXXXXXXXX",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Aurangabad",
+            "addressRegion": "Maharashtra",
+            "addressCountry": "IN"
+          }
+        }
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does TableMate POS work without internet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. TableMate saves new orders on the device and automatically syncs them to the kitchen and server as soon as the internet connection returns."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I control what each staff member can do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Hotel owners can assign roles such as Manager, Waiter, and Chef, and grant or remove specific permissions like creating orders, cancelling bills, or viewing the kitchen screen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can TableMate manage multiple hotels or restaurants?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Each property's tables, staff, menus, and orders are kept completely separate and secure under one owner account."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How fast do orders reach the kitchen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Orders appear on the kitchen display in real time, typically within one second of being placed by a waiter."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link visually-hidden">Skip to main content</a>
+
+    <header>
+      <div class="nav wrap">
+        <a href="#top" class="logo"
+          ><span class="logo-mark">TF</span> TableMate POS</a
+        >
+        <button
+          class="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          id="menuToggle"
+        >
+          ☰
+        </button>
+        <nav class="links" id="navLinks">
+          <a href="#features">Features</a>
+          <a href="#workflow">How it works</a>
+          <a href="#roles">Staff & roles</a>
+          <a href="#offline">Offline mode</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact" class="nav-cta">Book a demo</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" id="top">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="eyebrow">Live order sync • Works offline</span>
+            <h1>
+              Run your hotel floor and kitchen from
+              <span>one simple screen</span>
+            </h1>
+            <p class="lead">
+              TableMate POS replaces messy paper tickets and shouting across the
+              kitchen with a real-time app for tables, orders, and staff — built
+              for hotels and restaurants of any size.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary">Book a free demo</a>
+              <a href="#features" class="btn btn-secondary">See how it works</a>
+            </div>
+            <div class="hero-trust">
+              <div><strong>&lt;1s</strong>order-to-kitchen sync</div>
+              <div><strong>100%</strong>works without Wi-Fi</div>
+              <div><strong>Role-based</strong>staff access control</div>
+            </div>
+          </div>
+
+          <div class="ticket-stack" aria-hidden="true">
+            <div class="ticket ticket-1">
+              <div class="t-head">
+                <span>Table 7</span><span class="t-table">#ORD-1042</span>
+              </div>
+              <ul>
+                <li><span>Paneer Tikka x2</span><span>—</span></li>
+                <li><span>Butter Naan x4</span><span>—</span></li>
+                <li><span>Masala Chai x1</span><span>—</span></li>
+              </ul>
+              <span class="status-pill st-ordered" id="pill1">Ordered</span>
+            </div>
+            <div class="ticket ticket-2">
+              <div class="t-head">
+                <span>Table 12</span><span class="t-table">#ORD-1039</span>
+              </div>
+              <ul>
+                <li><span>Veg Biryani x1</span><span>—</span></li>
+                <li><span>Raita x1</span><span>—</span></li>
+              </ul>
+              <span class="status-pill st-ready" id="pill2"
+                >Ready for pickup</span
+              >
+              <div class="live-tag"><span class="live-dot"></span> live</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section class="features" id="features">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="eyebrow">Everything in one app</span>
+            <h2>Built for the busiest hour of your day</h2>
+            <p>
+              Every screen is designed so a waiter, chef, or manager can use it
+              in seconds — even on a cracked phone screen during a Saturday
+              night rush.
+            </p>
+          </div>
+          <div class="feature-grid">
+            <div class="feature-card">
+              <div class="feature-icon">🟢</div>
+              <h3>Visual table map</h3>
+              <p>
+                See every table at a glance with simple colours: green for free,
+                red for occupied, yellow for "bill requested." Tap a table to
+                start a new order instantly.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">👨‍🍳</div>
+              <h3>Kitchen display screen</h3>
+              <p>
+                Orders appear in the kitchen the second they're placed. Chefs
+                tap once to mark items as preparing or ready — no more shouting
+                or lost paper tickets.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🔔</div>
+              <h3>Instant waiter alerts</h3>
+              <p>
+                The moment food is ready, the assigned waiter's phone lights up.
+                No more food going cold on the kitchen counter while staff
+                search the floor.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🔐</div>
+              <h3>Staff permissions</h3>
+              <p>
+                Decide exactly what each team member can do — take orders,
+                cancel bills, view the kitchen screen — and change it anytime
+                from the owner dashboard.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">📶</div>
+              <h3>Works without internet</h3>
+              <p>
+                If the Wi-Fi drops, your team keeps working. Orders are saved on
+                the device and sync automatically the moment the connection
+                returns.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🏨</div>
+              <h3>Built for multiple properties</h3>
+              <p>
+                Running more than one hotel or restaurant? Each location's data,
+                staff, and menu stay completely separate and secure under your
+                single account.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WORKFLOW -->
+      <section class="workflow" id="workflow">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="eyebrow">From table to bill</span>
+            <h2>One order, five simple stages</h2>
+            <p>
+              Every order moves through clear stages that both the floor staff
+              and kitchen can see in real time — so nothing gets forgotten and
+              nothing goes cold.
+            </p>
+          </div>
+          <div class="flow-track">
+            <div class="flow-step active">
+              <div class="flow-num">1</div>
+              <h4>Ordered</h4>
+              <p>Waiter places the order from the table screen.</p>
+            </div>
+            <div class="flow-step">
+              <div class="flow-num">2</div>
+              <h4>Preparing</h4>
+              <p>Kitchen sees it instantly and starts cooking.</p>
+            </div>
+            <div class="flow-step">
+              <div class="flow-num">3</div>
+              <h4>Ready</h4>
+              <p>Chef taps "ready" — the waiter is notified at once.</p>
+            </div>
+            <div class="flow-step">
+              <div class="flow-num">4</div>
+              <h4>Served</h4>
+              <p>Waiter delivers the food and marks it served.</p>
+            </div>
+            <div class="flow-step">
+              <div class="flow-num">5</div>
+              <h4>Paid</h4>
+              <p>Bill is settled and the table goes green again.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ROLES -->
+      <section class="roles" id="roles">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="eyebrow">Set up your team in minutes</span>
+            <h2>The right access for every role</h2>
+            <p>
+              Add your staff once, and TableMate gives each person exactly the
+              tools they need — nothing more, nothing less.
+            </p>
+          </div>
+          <div class="role-grid">
+            <div class="role-card">
+              <h3>OWNER</h3>
+              <ul>
+                <li>Manage hotel details & tax info</li>
+                <li>Add, edit, block staff</li>
+                <li>Full access to every screen</li>
+                <li>Set permissions for any role</li>
+              </ul>
+            </div>
+            <div class="role-card">
+              <h3>MANAGER</h3>
+              <ul>
+                <li>Oversee tables & orders</li>
+                <li>View daily sales reports</li>
+                <li>Approve order cancellations</li>
+                <li>Assigned by the owner</li>
+              </ul>
+            </div>
+            <div class="role-card">
+              <h3>WAITER</h3>
+              <ul>
+                <li>Take and update orders</li>
+                <li>Manage assigned tables</li>
+                <li>Get instant "ready" alerts</li>
+                <li>Quick PIN login on shift</li>
+              </ul>
+            </div>
+            <div class="role-card">
+              <h3>CHEF</h3>
+              <ul>
+                <li>Touch-friendly kitchen screen</li>
+                <li>Update order status with one tap</li>
+                <li>See all incoming tickets live</li>
+                <li>No access to billing or staff data</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- OFFLINE -->
+      <section class="offline" id="offline">
+        <div class="wrap offline-grid">
+          <div>
+            <span class="eyebrow">Built for real-world Wi-Fi</span>
+            <h2>The internet drops. Service doesn't.</h2>
+            <p>
+              Hotel and restaurant Wi-Fi isn't always reliable — so TableMate is
+              built to keep working even when it isn't connected.
+            </p>
+            <ul>
+              <li>Table layouts and menus stay visible even when offline</li>
+              <li>New orders are saved on the device and queued safely</li>
+              <li>
+                Everything syncs automatically the moment connection returns
+              </li>
+              <li>
+                Conflicts are resolved automatically — no duplicate or lost
+                orders
+              </li>
+            </ul>
+          </div>
+          <div class="offline-visual">
+            <div class="sync-row">
+              <span class="sync-dot dot-synced"></span> Table 4 — order synced
+              to kitchen
+            </div>
+            <div class="sync-row">
+              <span class="sync-dot dot-pending"></span> Table 9 — saved on
+              device, syncing…
+            </div>
+            <div class="sync-row">
+              <span class="sync-dot dot-offline"></span> Connection lost —
+              working offline
+            </div>
+            <div class="sync-row">
+              <span class="sync-dot dot-synced"></span> Table 2 — bill marked as
+              paid
+            </div>
+            <div class="sync-row">
+              <span class="sync-dot dot-pending"></span> Table 9 — reconnected,
+              syncing now
+            </div>
+            <div class="sync-row">
+              <span class="sync-dot dot-synced"></span> Table 9 — order synced
+              successfully
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="offline" id="faq">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="eyebrow">Common questions</span>
+            <h2>Frequently asked questions</h2>
+          </div>
+          <div class="feature-grid">
+            <div class="feature-card">
+              <h3>Does TableMate POS work without internet?</h3>
+              <p>
+                Yes. New orders are saved on the device and automatically sync
+                to the kitchen and server the moment your connection returns.
+              </p>
+            </div>
+            <div class="feature-card">
+              <h3>Can I control what each staff member can do?</h3>
+              <p>
+                Yes. Owners can assign roles like Manager, Waiter, and Chef, and
+                grant or remove individual permissions such as creating orders
+                or viewing the kitchen screen.
+              </p>
+            </div>
+            <div class="feature-card">
+              <h3>Can TableMate manage multiple hotels?</h3>
+              <p>
+                Yes. Each property's tables, staff, menus, and orders stay
+                completely separate and secure under one owner account.
+              </p>
+            </div>
+            <div class="feature-card">
+              <h3>How fast do orders reach the kitchen?</h3>
+              <p>
+                Orders appear on the kitchen display in real time — typically
+                within one second of being placed by a waiter.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta-band">
+        <div class="wrap">
+          <h2>See TableMate running in your hotel</h2>
+          <p>
+            We'll set up a free demo with your own table layout and menu so your
+            team can try it before you decide.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Request a free demo</a>
+            <a href="#features" class="btn btn-secondary"
+              >Explore features again</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact" id="contact">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="eyebrow">Let's talk</span>
+            <h2>Get in touch with our team</h2>
+            <p>
+              Have questions about setup, pricing, or your specific hotel? Reach
+              out — we usually reply within one business day.
+            </p>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="contact-icon">✉️</div>
+                <div>
+                  <h4>Email</h4>
+                  <p>
+                    <a href="mailto:hello@tablemate.com">hello@tablemate.com</a>
+                  </p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">📞</div>
+                <div>
+                  <h4>Phone</h4>
+                  <p><a href="tel:+919XXXXXXXXX">+91 9XXXXXXXXX</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <div>
+                  <h4>Office</h4>
+                  <p>Aurangabad, Maharashtra, India</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">🕐</div>
+                <div>
+                  <h4>Support hours</h4>
+                  <p>Mon–Sat, 9:00 AM – 7:00 PM IST</p>
+                </div>
+              </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <label for="name">Your name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  placeholder="e.g. Rohan Sharma"
+                />
+              </div>
+              <div class="form-row">
+                <label for="hotel">Hotel / restaurant name</label>
+                <input
+                  type="text"
+                  id="hotel"
+                  name="hotel"
+                  placeholder="e.g. Sunrise Residency"
+                />
+              </div>
+              <div class="form-row">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  placeholder="you@example.com"
+                />
+              </div>
+              <div class="form-row">
+                <label for="message">What would you like to know?</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  required
+                  placeholder="Tell us about your hotel and what you'd like TableMate to handle."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Send message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-row">
+        <a href="#top" class="logo"
+          ><span class="logo-mark">TF</span> TableMate POS</a
+        >
+        <div class="footer-links">
+          <a href="#features">Features</a>
+          <a href="#roles">Roles</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div>© 2026 TableMate POS. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+      menuToggle.addEventListener("click", () => {
+        const open = navLinks.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", open);
+      });
+      navLinks.querySelectorAll("a").forEach((a) =>
+        a.addEventListener("click", () => {
+          navLinks.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", false);
+        }),
+      );
+
+      // Animated order ticket cycling through statuses (signature element)
+      const statuses = [
+        { cls: "st-ordered", text: "Ordered" },
+        { cls: "st-preparing", text: "Preparing" },
+        { cls: "st-ready", text: "Ready for pickup" },
+        { cls: "st-served", text: "Served" },
+        { cls: "st-paid", text: "Paid" },
+      ];
+      const pill1 = document.getElementById("pill1");
+      let i = 0;
+      const prefersReduced = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+      if (pill1 && !prefersReduced) {
+        setInterval(() => {
+          i = (i + 1) % statuses.length;
+          pill1.className = "status-pill " + statuses[i].cls;
+          pill1.textContent = statuses[i].text;
+        }, 2200);
+      }
+
+      // Contact form (demo only — no backend wired)
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          alert(
+            "Thanks! Your message has been noted. We will get back to you soon at the email you provided.",
+          );
+          this.reset();
+        });
+    </script>
+  </body>
+</html>
